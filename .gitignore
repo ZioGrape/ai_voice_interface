@@ -1,0 +1,17 @@
+env/
+venv/
+models/
+*.h5
+*.pt
+*.onnx
+*.bin
+*.zip
+*.tmp
+
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.env
+.env/
+*.DS_Store
